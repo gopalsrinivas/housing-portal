@@ -1,36 +1,198 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Housing Portal
 
-## Getting Started
+A modern Property Value Estimation Portal built using Next.js and TypeScript.
 
-First, run the development server:
+---
+
+# Overview
+
+Housing Portal is a responsive web application that allows users to estimate property values, visualize prediction trends, compare multiple predictions, and analyze model statistics through an intuitive user interface.
+
+---
+
+# Technologies Used
+
+* Next.js 15
+* React
+* TypeScript
+* Tailwind CSS
+* React Hook Form
+* Recharts
+* React Hot Toast
+
+---
+
+# Features
+
+## Navigation & Layout
+
+* Shared Layout
+* Navigation Bar
+* Responsive Design
+* App Router Based Navigation
+
+---
+
+## Property Value Estimator
+
+### Property Input Form
+
+Users can enter:
+
+* Square Footage
+* Bedrooms
+* Bathrooms
+* Year Built
+* Lot Size
+* Distance To City Center
+* School Rating
+
+### Validation
+
+* Client-side Validation
+* Required Field Validation
+* User-Friendly Error Messages
+
+### Prediction Results
+
+* Estimated Property Price Display
+* Loading State
+* Error Handling
+* Success Notifications
+
+---
+
+## Prediction Analytics
+
+### Prediction History
+
+* History Table
+* Sort by Highest Price
+* Sort by Lowest Price
+
+### Summary Statistics
+
+* Total Predictions
+* Highest Price
+* Lowest Price
+* Average Price
+
+### Data Visualization
+
+* Bar Chart Visualization
+* Property Comparison Table
+
+### Export
+
+* Export Prediction History to CSV
+
+---
+
+## Analytics Dashboard
+
+Displays:
+
+* R² Score
+* Mean Squared Error (MSE)
+* Feature Count
+* Model Intercept
+* Feature Coefficients
+
+---
+
+## User Experience Features
+
+* Responsive UI
+* Loading Screen
+* Error Boundary
+* Toast Notifications
+* Reusable Components
+* Custom React Hooks
+
+---
+
+# Project Structure
+
+```text
+housing-portal/
+│
+├── app/
+│   ├── analytics/
+│   ├── property-estimator/
+│   ├── layout.tsx
+│   ├── loading.tsx
+│   └── error.tsx
+│
+├── components/
+│
+├── hooks/
+│
+├── services/
+│
+├── public/
+│
+└── README.md
+```
+
+---
+
+# Installation
+
+## Install Dependencies
+
+```bash
+npm install
+```
+
+## Run Development Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Application URL:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+# Available Pages
 
-To learn more about Next.js, take a look at the following resources:
+## Home
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```text
+/
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Property Estimator
 
-## Deploy on Vercel
+```text
+/property-estimator
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Analytics Dashboard
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```text
+/analytics
+```
+
+---
+
+# Highlights
+
+* Modern Next.js Architecture
+* App Router Implementation
+* Reusable Component Design
+* Responsive Tailwind UI
+* Custom Hook Based State Management
+* Interactive Charts & Tables
+* CSV Export Support
+* Clean and Maintainable Code Structure
+
+---
+
+# Author
+
+Gopala Srinivas
