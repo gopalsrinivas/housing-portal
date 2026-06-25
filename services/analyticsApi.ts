@@ -1,9 +1,16 @@
 import axios from "axios";
 
-export const getModelInfo = async () => {
-  const response = await axios.get(
-    "http://127.0.0.1:8000/model-info"
-  );
+const FASTAPI_URL =
+  process.env
+    .NEXT_PUBLIC_FASTAPI_URL;
 
-  return response.data;
-};
+export const getModelInfo =
+  async () => {
+
+    const response =
+      await axios.get(
+        `${FASTAPI_URL}/model-info`
+      );
+
+    return response.data;
+  };

@@ -1,6 +1,12 @@
 import axios from "axios";
 
-export const predictPrice = async (data: any) => {
+const FASTAPI_URL =
+  process.env
+    .NEXT_PUBLIC_FASTAPI_URL;
+
+export const predictPrice = async (
+  data: any
+) => {
   const payload = {
     features: [
       Number(data.square_footage),
@@ -13,14 +19,21 @@ export const predictPrice = async (data: any) => {
     ],
   };
 
-  console.log("Sending Payload:", payload);
-
-  const response = await axios.post(
-    "http://127.0.0.1:8000/predict",
+  console.log(
+    "Sending Payload:",
     payload
   );
 
-  console.log("Response:", response.data);
+  const response =
+    await axios.post(
+      `${FASTAPI_URL}/predict`,
+      payload
+    );
+
+  console.log(
+    "Response:",
+    response.data
+  );
 
   return response.data;
 };

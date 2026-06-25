@@ -1,0 +1,18 @@
+version: "3.9"
+
+services:
+  housing-portal:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    container_name: housing-portal
+
+    ports:
+      - "3000:3000"
+
+    environment:
+      - NEXT_PUBLIC_FASTAPI_URL=http://host.docker.internal:8000
+      - NEXT_PUBLIC_SPRINGBOOT_URL=http://host.docker.internal:8080
+
+    restart: unless-stopped

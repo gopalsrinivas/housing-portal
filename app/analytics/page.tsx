@@ -64,7 +64,7 @@ export default function AnalyticsPage() {
       </div>
 
       <div className="mt-10 bg-white shadow-lg rounded-xl p-6">
-        <h2 className="text-2xl font-bold mb-6">
+        <h2 className="text-2xl font-bold mb-6 text-gray-500">
           Feature Coefficients
         </h2>
 
@@ -87,11 +87,11 @@ export default function AnalyticsPage() {
                   key={index}
                   className="border-b hover:bg-gray-50"
                 >
-                  <td className="p-3">
+                  <td className="p-3 text-gray-500">
                     Feature {index + 1}
                   </td>
 
-                  <td className="p-3 font-semibold">
+                  <td className="p-3 text-gray-700 font-semibold">
                     {value.toFixed(2)}
                   </td>
                 </tr>

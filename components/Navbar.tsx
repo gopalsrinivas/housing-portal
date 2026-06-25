@@ -15,6 +15,14 @@ export default function Navbar() {
         <Link href="/analytics" className="hover:underline">
           Analytics
         </Link>
+
+        <Link
+          href="/market-analysis"
+          className="hover:underline"
+        >
+          Market Analysis
+        </Link>
+        
       </div>
     </nav>
   );
